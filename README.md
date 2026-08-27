@@ -400,4 +400,5 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0175-combine-two-tables](https://github.com/Thershna/leetcode_practice/tree/main/0175-combine-two-tables/) | Easy |
+| [1693-daily-leads-and-partners](https://github.com/Thershna/leetcode_practice/tree/main/1693-daily-leads-and-partners/) | Easy |
 <!---LeetCode Topics End-->
