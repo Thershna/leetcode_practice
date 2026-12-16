@@ -67,6 +67,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1991-find-the-middle-index-in-array](https://github.com/Thershna/leetcode_practice/tree/main/1991-find-the-middle-index-in-array/) | Easy |
 | [2185-counting-words-with-a-given-prefix](https://github.com/Thershna/leetcode_practice/tree/main/2185-counting-words-with-a-given-prefix/) | Easy |
 | [2344-minimum-deletions-to-make-array-divisible](https://github.com/Thershna/leetcode_practice/tree/main/2344-minimum-deletions-to-make-array-divisible/) | Hard |
+| [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/Thershna/leetcode_practice/tree/main/2357-make-array-zero-by-subtracting-equal-amounts/) | Easy |
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -132,6 +133,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1331-rank-transform-of-an-array](https://github.com/Thershna/leetcode_practice/tree/main/1331-rank-transform-of-an-array/) | Easy |
 | [1491-average-salary-excluding-the-minimum-and-maximum-salary](https://github.com/Thershna/leetcode_practice/tree/main/1491-average-salary-excluding-the-minimum-and-maximum-salary/) | Easy |
 | [2344-minimum-deletions-to-make-array-divisible](https://github.com/Thershna/leetcode_practice/tree/main/2344-minimum-deletions-to-make-array-divisible/) | Hard |
+| [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/Thershna/leetcode_practice/tree/main/2357-make-array-zero-by-subtracting-equal-amounts/) | Easy |
 ## Heap (Priority Queue)
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -141,6 +143,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0506-relative-ranks](https://github.com/Thershna/leetcode_practice/tree/main/0506-relative-ranks/) | Easy |
 | [0912-sort-an-array](https://github.com/Thershna/leetcode_practice/tree/main/0912-sort-an-array/) | Medium |
 | [2344-minimum-deletions-to-make-array-divisible](https://github.com/Thershna/leetcode_practice/tree/main/2344-minimum-deletions-to-make-array-divisible/) | Hard |
+| [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/Thershna/leetcode_practice/tree/main/2357-make-array-zero-by-subtracting-equal-amounts/) | Easy |
 ## Number Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -199,6 +202,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1331-rank-transform-of-an-array](https://github.com/Thershna/leetcode_practice/tree/main/1331-rank-transform-of-an-array/) | Easy |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/Thershna/leetcode_practice/tree/main/1358-number-of-substrings-containing-all-three-characters/) | Medium |
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/Thershna/leetcode_practice/tree/main/1941-check-if-all-characters-have-equal-number-of-occurrences/) | Easy |
+| [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/Thershna/leetcode_practice/tree/main/2357-make-array-zero-by-subtracting-equal-amounts/) | Easy |
 ## Divide and Conquer
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -241,6 +245,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0135-candy](https://github.com/Thershna/leetcode_practice/tree/main/0135-candy/) | Hard |
 | [0179-largest-number](https://github.com/Thershna/leetcode_practice/tree/main/0179-largest-number/) | Medium |
 | [0976-largest-perimeter-triangle](https://github.com/Thershna/leetcode_practice/tree/main/0976-largest-perimeter-triangle/) | Easy |
+| [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/Thershna/leetcode_practice/tree/main/2357-make-array-zero-by-subtracting-equal-amounts/) | Easy |
 ## Counting Sort
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -340,6 +345,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0844-backspace-string-compare](https://github.com/Thershna/leetcode_practice/tree/main/0844-backspace-string-compare/) | Easy |
+| [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/Thershna/leetcode_practice/tree/main/2357-make-array-zero-by-subtracting-equal-amounts/) | Easy |
 ## Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
